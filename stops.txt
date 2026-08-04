@@ -1,0 +1,510 @@
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,wheelchair_boarding
+1,1,"Multimodal Transportation Center",,33.959988,-83.370437,,,0,,0
+10,10,"Freeman and Sunnyhills IB",,33.98224,-83.363907,,,0,,0
+10002,10002,"Alps Rd at North Alps Square IB",,33.948539,-83.409591,,,0,,0
+10009,10009,"3040 Atlanta Highway",,33.943499,-83.441382,,,0,,0
+1001,1001,"Ruth Dr and Artisan Pl IB",,33.970267,-83.374839,,,0,,0
+10013,10013,"3400 Atlanta Highway",,33.939683,-83.453306,,,0,,0
+10014,10014,"Atlanta Hwy at Sr. Sol",,33.947535,-83.418304,,,0,,0
+10016,10016,"3650 Atlanta Highway",,33.939224,-83.458449,,,0,,0
+10019,10019,"3640 Atlanta Highway",,33.939262,-83.456542,,,0,,0
+10025,10025,"Barber St at Cleveland Ave OB",,33.967024,-83.386002,,,0,,0
+10026,10026,"Barber St Btw Oneta and Alexander OB",,33.972948,-83.387771,,,0,,0
+10029,10029,"Barnett Shoals Rd at Bailey St IB",,33.944831,-83.353828,,,0,,0
+10031,10031,"Barnett Shoals Rd at Burger King IB",,33.92425,-83.340268,,,0,,0
+10032,10032,"445 Barnett Shoals Rd at Dekle Dr IB",,33.94082,-83.351549,,,0,,0
+10034,10034,"Barnett Shoals Rd at Georgetown Cir IB",,33.926959,-83.340781,,,0,,0
+10035,10035,"Barnett Shoals at Green Acres SC OB",,33.92365,-83.34032,,,0,,0
+10036,10036,"Barnett Shoals Rd at Research Dr OB",,33.929309,-83.343004,,,0,,0
+10038,10038,"335 Barnett Shoals Rd at Johnson Dr IB",,33.94241,-83.35253,,,0,,0
+10039,10039,"Barnett Shoals Rd at Park Ridge Dr IB",,33.930386,-83.343857,,,0,,0
+10040,10040,"Barnett Shoals Rd at Habachi",,33.922634,-83.341114,,,0,,0
+10044,10044,"1035 Barnett Shoals Rd at The Summit",,33.932368,-83.348099,,,0,,0
+10045,10045,"Barnett Shoals at Windaway Town Homes OB",,33.932521,-83.3489,,,0,,0
+10046,10046,"Baxter St Across From Clarke Central IB",,33.948678,-83.389728,,,0,,0
+10050,10050,"Baxter St at Church St IB",,33.949928,-83.384268,,,0,,0
+10051,10051,"Baxter St at Church St OB",,33.950214,-83.383641,,,0,,0
+10052,10052,"Baxter St at Clarke Central HS OB",,33.948897,-83.38932,,,0,,0
+10053,10053,"Baxter St at Collins Av Across Police IB",,33.947428,-83.396224,,,0,,0
+10054,10054,"Baxter St at Dudley St ACC Library OB",,33.946295,-83.40228,,,0,,0
+10056,10056,"Baxter St at E Cloverhurst Ave IB",,33.95108,-83.379285,,,0,,0
+10057,10057,"Baxter St at Finley St IB",,33.950668,-83.381131,,,0,,0
+10060,10060,"Baxter St Btw Columbus and Collins OB",,33.947547,-83.395984,,,0,,0
+10061,10061,"Baxter St at Newton St OB",,33.951321,-83.379029,,,0,,0
+10062,10062,"Baxter St at Paris St IB",,33.947653,-83.394094,,,0,,0
+10063,10063,"Baxter St at Paris St OB",,33.947718,-83.394366,,,0,,0
+10064,10064,"Baxter St at S Finley OB",,33.950909,-83.380736,,,0,,0
+10067,10067,"Baxter St at S Rocksprings St IB",,33.948118,-83.392087,,,0,,0
+10069,10069,"105 Boulder Trail",,33.916568,-83.321731,,,0,,0
+10070,10070,"Boulevard at Barber St IB",,33.965225,-83.385797,,,0,,0
+10072,10072,"Camelia Dr Btw Gardenia and Broad OB",,33.950806,-83.414587,,,0,,0
+10073,10073,"Cedar Shoals Dr Across From E Paces Dr",,33.921153,-83.326169,,,0,,0
+10074,10074,"1525 Cedar Shoals Dr IB",,33.918895,-83.323905,,,0,,0
+10075,10075,"1587 Cedar Shoals Dr IB",,33.917118,-83.32177,,,0,,0
+10076,10076,"Cedar Shoals Dr at Alden Ct",,33.913029,-83.317047,,,0,,0
+10077,10077,"Cedar Shoals Dr at Bayberry Ct",,33.91426,-83.318541,,,0,,0
+10078,10078,"Cedar Shoals Dr at Boulder Trl",,33.916832,-83.32168,,,0,,0
+10079,10079,"1395 Cedar Shoals Drive",,33.9206,-83.32511,,,0,,0
+10081,10081,"Cedar Shoals Dr at Crows Nest Ct",,33.918797,-83.324066,,,0,,0
+10082,10082,"Cedar Shoals Dr at E Paces Dr IB",,33.921287,-83.326064,,,0,,0
+10083,10083,"Cedar Shoals Dr at Essex Ct",,33.915481,-83.32006,,,0,,0
+10089,10089,"Cedar Shoals Dr at Spring Lake Dr IB",,33.922812,-83.328873,,,0,,0
+1009,1009,"Bobby Snipes Building OB",,33.971125,-83.38734,,,0,,0
+10090,10090,"Cedar Shoals Dr at Studio Ct",,33.918158,-83.323348,,,0,,0
+10092,10092,"1800 Cedar Shoals Drive",,33.911361,-83.314949,,,0,,0
+10097,10097,"Chase St at Miles St IB",,33.969376,-83.392511,,,0,,0
+10098,10098,"Chase St at Nantahala Ave IB",,33.967663,-83.392704,,,0,,0
+10099,10099,"Chase St at Oneta St IB",,33.971076,-83.392339,,,0,,0
+101,101,"ACC Library at 2025 Baxter Street",,33.946049,-83.402878,,,0,,0
+1010,1010,"Hull and Hoyt IB",,33.963818,-83.379606,,,0,,0
+10101,10101,"Chase St at Winston Dr IB",,33.976644,-83.39366,,,0,,0
+10105,10105,"College Station Across Riverbend Rd IB",,33.932137,-83.364102,,,0,,0
+10106,10106,"College Station Across Rivers Crossng IB",,33.930999,-83.358131,,,0,,0
+10107,10107,"College Station at College Cir 1st Stop",,33.922074,-83.351145,,,0,,0
+10108,10108,"College Station at College Cir 2nd Stop",,33.925764,-83.354902,,,0,,0
+10109,10109,"Intramural Fields",,33.934908,-83.371514,,,0,,0
+10112,10112,"College Station Rd at Mark Twain Cir IB",,33.921803,-83.349967,,,0,,0
+10113,10113,"953 College Station at Poultry Research",,33.927623,-83.355727,,,0,,0
+10114,10114,"College Station Rd at Riverbend Rd OB",,33.931945,-83.363528,,,0,,0
+10115,10115,"850 College Station",,33.930988,-83.35849,,,0,,0
+10116,10116,"1078 College Station at Segrest Cir OB",,33.922024,-83.351773,,,0,,0
+10117,10117,"1012 College Station at University Cir",,33.924088,-83.354515,,,0,,0
+10118,10118,"960 College Station - U.S. EPA",,33.927451,-83.355942,,,0,,0
+10120,10120,"Cook Dr at Cook Cir OB",,33.959299,-83.348393,,,0,,0
+10124,10124,"Dublin St at Arch St OB",,33.952297,-83.352798,,,0,,0
+10126,10126,"E Broad St at Derby St OB",,33.954612,-83.358827,,,0,,0
+10128,10128,"E Broad St at N Poplar St OB",,33.957034,-83.362571,,,0,,0
+10129,10129,"E Broad St at S Peter St OB",,33.956391,-83.361537,,,0,,0
+10134,10134,"E Dougherty St at N Jackson St OB",,33.961938,-83.37537,,,0,,0
+10139,10139,"East Campus Rd at Rogers Rd IB",,33.93118,-83.377927,,,0,,0
+10141,10141,"Epps Bridge Rd at Atlanta Hwy IB",,33.945569,-83.427761,,,0,,0
+10142,10142,"Epps Bridge Rd at Old Epps Bridge Rd OB",,33.946316,-83.42664,,,0,,0
+10144,10144,"1st St at 4th St Strickland Corner OB",,33.968749,-83.365036,,,0,,0
+10145,10145,"1st St between Wateroak St and Odd St OB",,33.967004,-83.363875,,,0,,0
+10147,10147,"4th St at Boys and Girls Club IB",,33.97128,-83.360628,,,0,,0
+10148,10148,"4th St at HB Stroud IB",,33.972293,-83.358098,,,0,,0
+10149,10149,"4th St at Oak Hill Apts IB",,33.97325,-83.356556,,,0,,0
+10154,10154,"Freeman Dr at Ashmore Dr 1st IB",,33.987636,-83.364217,,,0,,0
+10157,10157,"Freemen Dr at Ashmore Dr 2nd IB",,33.985678,-83.364173,,,0,,0
+10158,10158,"Gaines School Rd Across Hilsman MS OB",,33.930378,-83.334396,,,0,,0
+10159,10159,"Gaines School Rd at Barrington Pl OB",,33.929043,-83.335761,,,0,,0
+10160,10160,"Gaines School Rd at Briarcliff Ln IB",,33.936206,-83.325858,,,0,,0
+10161,10161,"Gaines School Rd at Cedar Creek Dr OB",,33.931945,-83.332804,,,0,,0
+10162,10162,"Gaines School Rd at Cedar Pointe Dr OB",,33.932785,-83.331274,,,0,,0
+10164,10164,"Gaines School Rd at Civitan Club Dr OB",,33.93472,-83.327581,,,0,,0
+10166,10166,"1060 Gaines School Road",,33.926449,-83.338695,,,0,,0
+10168,10168,"Gaines School Rd at McDonalds IB",,33.937327,-83.324393,,,0,,0
+10169,10169,"Gaines School Rd at Hilsman MS IB",,33.929571,-83.335554,,,0,,0
+10170,10170,"Gaines School Rd at Hilsman IB",,33.930667,-83.334343,,,0,,0
+10172,10172,"Gaines School Rd at Ponderosa Dr OB",,33.934251,-83.328201,,,0,,0
+10182,10182,"955 Hawthorne Avenue",,33.969924,-83.413696,,,0,,0
+10183,10183,"495 Hawthorne Avenue",,33.958523,-83.412954,,,0,,0
+10184,10184,"415 Hawthorne Avenue",,33.955395,-83.412109,,,0,,0
+10186,10186,"Hawthorne Ave at Oglethorpe Ave Outbound",,33.962121,-83.414167,,,0,,0
+10187,10187,"Hawthorne Ave at Old Epps Bridge Rd OB",,33.951086,-83.409829,,,0,,0
+10188,10188,"Hawthorne Ave at Old W Broad St IB",,33.954307,-83.411172,,,0,,0
+10189,10189,"Power Shopping Center OB",,33.955185,-83.411751,,,0,,0
+10190,10190,"205 Hawthorne Avenue",,33.951214,-83.409996,,,0,,0
+10191,10191,"Hawthorne Ave at Edwards Dr OB",,33.959609,-83.413003,,,0,,0
+10192,10192,"175 International Dr at Reserve Apts",,33.925272,-83.347603,,,0,,0
+10194,10194,"210 Highland Park Dr IB",,33.913787,-83.320748,,,0,,0
+10195,10195,"246 Highland Park Dr IB",,33.912402,-83.318786,,,0,,0
+10198,10198,"110 International Dr at Polo Club Apts",,33.923751,-83.347456,,,0,,0
+10201,10201,"Jefferson River Rd at Camak Dr IB",,33.99117,-83.426149,,,0,,0
+10202,10202,"Jefferson River Rd at Sage Lane IB",,33.999387,-83.425923,,,0,,0
+10203,10203,"Jefferson River Rd at Southridge Dr IB",,33.996919,-83.42663,,,0,,0
+10204,10204,"Kathwood Dr at Club Dr OB",,33.985497,-83.41239,,,0,,0
+10205,10205,"Kathwood Dr at Cumberland Ct OB",,33.987946,-83.403578,,,0,,0
+10207,10207,"Kathwood Dr at Kathwood Townhouses OB",,33.986978,-83.405551,,,0,,0
+10210,10210,"Lakeside Dr at Bldg A 2nd Stop IB",,33.914313,-83.375411,,,0,,0
+10211,10211,"Lakeside Dr at Bldg I IB",,33.915519,-83.376967,,,0,,0
+10213,10213,"Lakeside Dr at Bldg L IB",,33.913524,-83.376838,,,0,,0
+10214,10214,"Lexington Rd Across From Cooper Rd OB",,33.935612,-83.316863,,,0,,0
+10215,10215,"1560 Lexington Road",,33.946373,-83.352379,,,0,,0
+10216,10216,"Lexington Rd at Cooper Rd IB",,33.935719,-83.316513,,,0,,0
+10217,10217,"Lexington Rd at Diversion Center IB",,33.942623,-83.331116,,,0,,0
+10218,10218,"Lexington Rd at East Meadow Dr IB",,33.937721,-83.320381,,,0,,0
+10219,10219,"2205 Lexington Road",,33.944942,-83.339995,,,0,,0
+10220,10220,"Lexington Rd at Indiana Ave OB",,33.945512,-83.346732,,,0,,0
+10221,10221,"1735 Lexington Road",,33.946198,-83.347954,,,0,,0
+10222,10222,"Lexington Rd at The Oaks Apts OB",,33.936732,-83.318999,,,0,,0
+10223,10223,"1960 Lexington Road",,33.944628,-83.343688,,,0,,0
+10224,10224,"2194 Lexington Road",,33.944683,-83.340711,,,0,,0
+10225,10225,"Lexington Rd at Lowes IB",,33.939734,-83.324073,,,0,,0
+10226,10226,"Lexington Rd at Mabry Dr IB",,33.944853,-83.342568,,,0,,0
+10227,10227,"Lexington Rd at Pinnacle Bank OB",,33.939911,-83.32505,,,0,,0
+10228,10228,"Lexington Rd at Reed St OB",,33.933799,-83.313445,,,0,,0
+10229,10229,"Lexington Rd at Seagraves Dr OB",,33.942652,-83.332077,,,0,,0
+10230,10230,"Lexington Rd at Shadybrook Dr OB",,33.943507,-83.334541,,,0,,0
+10233,10233,"Lexington Rd at Thorton Plaza OB",,33.942187,-83.330395,,,0,,0
+10236,10236,"Lexington Rd at Willowood OB",,33.937861,-83.321129,,,0,,0
+10238,10238,"Macon Highway at Showtime Bowl IB",,33.920078,-83.385582,,,0,,0
+10241,10241,"Martin Cir at Luther Ln OB",,33.957028,-83.347726,,,0,,0
+10243,10243,"McKinley Dr at E Carver Dr IB",,33.961249,-83.355666,,,0,,0
+10244,10244,"Mitchell Bridge Rd at Tallassee Rd OB",,33.965169,-83.42993,,,0,,0
+10247,10247,"Nellie B Ave at Martin Cir IB",,33.955664,-83.347226,,,0,,0
+10248,10248,"Newton Bridge Rd at Fritz Mar Ln OB",,33.985256,-83.396688,,,0,,0
+10249,10249,"Newton Bridge Rd at Fritz Mar Ln IB",,33.985262,-83.396865,,,0,,0
+10251,10251,"Newton Bridge Rd at Paradise Blvd OB",,33.981835,-83.396094,,,0,,0
+10252,10252,"Newton Bridge Rd at Paradise Blvd IB",,33.981779,-83.39626,,,0,,0
+10256,10256,"North Ave at CVS Pharmacy IB",,33.975493,-83.364898,,,0,,0
+10259,10259,"North Ave at Spring Ct IB",,33.971595,-83.366904,,,0,,0
+10260,10260,"North Ave at Stonecrest Apartments IB",,33.968951,-83.369066,,,0,,0
+10261,10261,"North Ave at Strickland St OB",,33.969432,-83.368473,,,0,,0
+10262,10262,"86 North Avenue",,33.965368,-83.372486,,,0,,0
+10263,10263,"337 Oak Street",,33.951839,-83.362845,,,0,,0
+10264,10264,"Oak St at Carr St OB",,33.950898,-83.361771,,,0,,0
+10266,10266,"235 Oak St at Poplar St IB",,33.95328,-83.365082,,,0,,0
+10270,10270,"795 Oglethorpe Avenue",,33.96189,-83.414718,,,0,,0
+10271,10271,"1435 Oglethorpe Avenue",,33.962582,-83.426139,,,0,,0
+10272,10272,"1155 Oglethorpe Avenue",,33.962296,-83.421714,,,0,,0
+10273,10273,"Oglethorpe Ave at Forest Heights Dr",,33.962096,-83.419684,,,0,,0
+10274,10274,"Oglethorpe Ave at Ga 10 Loop OB",,33.963703,-83.427404,,,0,,0
+10275,10275,"Oglethorpe Ave at Gilleland Dr IB",,33.961558,-83.416175,,,0,,0
+10276,10276,"1005 Oglethorpe Avenue",,33.961912,-83.417968,,,0,,0
+10277,10277,"Oglethorpe Ave at Knottingham Dr OB",,33.962119,-83.418403,,,0,,0
+10278,10278,"Oglethorpe Ave at Resource Medical OB",,33.962733,-83.42445,,,0,,0
+10288,10288,"Old Jefferson Rd at Camak Dr IB",,33.98854,-83.422519,,,0,,0
+10289,10289,"Old Jefferson Rd at Floyd Dr IB",,33.984772,-83.418293,,,0,,0
+10292,10292,"Peter St at Moreland Ave IB",,33.961126,-83.358,,,0,,0
+10295,10295,"1135 Prince Avenue",,33.962158,-83.395912,,,0,,0
+10300,10300,"1490 Prince Ave",,33.964747,-83.40284,,,0,,0
+10302,10302,"1001 Prince Avenue",,33.961949,-83.39349,,,0,,0
+10306,10306,"1295 Prince Avenue",,33.963222,-83.400665,,,0,,0
+10307,10307,"598 Prince Avenue",,33.961207,-83.387748,,,0,,0
+10308,10308,"2000 Prince Ave",,33.968315,-83.407691,,,0,,0
+10309,10309,"1084 Prince Ave",,33.962299,-83.395416,,,0,,0
+10311,10311,"1650 Prince Ave",,33.966617,-83.405539,,,0,,0
+10313,10313,"784 Prince Ave",,33.961609,-83.390198,,,0,,0
+10314,10314,"1390 Prince Ave",,33.963745,-83.401337,,,0,,0
+10319,10319,"Riverbend Pkwy at Players Club Apts OB",,33.92185,-83.368249,,,0,,0
+10320,10320,"Riverbend Pkwy at Riverbend Club Apts IB",,33.924972,-83.369295,,,0,,0
+10321,10321,"Riverbend Pkwy at Surrey Sq Apts OB",,33.924267,-83.369445,,,0,,0
+10322,10322,"Riverbend Rd at CCRC Bldg IB",,33.928303,-83.368324,,,0,,0
+10323,10323,"Riverbend Rd at S Research Lab OB",,33.930472,-83.364966,,,0,,0
+10324,10324,"Riverbend Rd at UGA Campus Mail OB",,33.929607,-83.367253,,,0,,0
+10325,10325,"S Research Lab IB",,33.93036,-83.364911,,,0,,0
+10329,10329,"S Lumpkin St at 2136 S Lumpkin St OB",,33.928395,-83.391224,,,0,,0
+10330,10330,"S Lumpkin St at Cemetery OB",,33.921079,-83.389644,,,0,,0
+10331,10331,"S Lumpkin St at Rutherford St IB",,33.942091,-83.384764,,,0,,0
+10332,10332,"Princeton UMC OB",,33.919941,-83.3879,,,0,,0
+10333,10333,"S Lumpkin St at Old Princeton Rd OB",,33.924331,-83.391509,,,0,,0
+10334,10334,"S Lumpkin St at W Rutherford St OB",,33.942348,-83.384547,,,0,,0
+10335,10335,"S Lumpkin St at West Lake Dr OB",,33.932617,-83.391924,,,0,,0
+10337,10337,"S Milledge Ave at Jamestown Apts IB",,33.927019,-83.378932,,,0,,0
+10339,10339,"S Milledge Ave at Davis St OB",,33.925036,-83.378657,,,0,,0
+10341,10341,"S Milledge at Shops Of South Athens OB",,33.923907,-83.378608,,,0,,0
+10342,10342,"S Milledge Ave at Argo Apts IB",,33.923471,-83.37834,,,0,,0
+10346,10346,"Strickland St at North Ave",,33.969743,-83.36796,,,0,,0
+10348,10348,"Tallassee Rd at Mitchell Bridge Rd IB",,33.965653,-83.429852,,,0,,0
+10349,10349,"3rd St at 1st St Corner OB",,33.965362,-83.363335,,,0,,0
+10350,10350,"3rd St at John St OB",,33.964433,-83.366272,,,0,,0
+10352,10352,"3rd St at Pearl St OB",,33.963635,-83.367468,,,0,,0
+10353,10353,"Timothy Rd at Rhodes Dr OB",,33.91719,-83.398972,,,0,,0
+10357,10357,"Vincent Dr at Acadia Way IB",,33.997767,-83.406052,,,0,,0
+10358,10358,"Vincent Dr at Chatham Dr IB",,33.99982,-83.419723,,,0,,0
+10360,10360,"Vincent Dr at Chesterton Way IB",,33.99839,-83.410682,,,0,,0
+10361,10361,"Vincent Dr at Derricotte Rd IB",,34.000362,-83.422243,,,0,,0
+10363,10363,"Vincent Dr at Winery Way IB",,33.998758,-83.413019,,,0,,0
+10365,10365,"Vine St Between Arch St And Dublin St OB",,33.954459,-83.353249,,,0,,0
+10366,10366,"Vine St at Vine Cir IB",,33.960474,-83.361856,,,0,,0
+10368,10368,"2434 West Broad",,33.948004,-83.417687,,,0,,0
+10369,10369,"Broad at Billups OB",,33.953864,-83.392356,,,0,,0
+10371,10371,"2350 West Broad",,33.9487,-83.414672,,,0,,0
+10372,10372,"W Broad St at Church St OB",,33.955683,-83.385516,,,0,,0
+10373,10373,"W Broad St at Church St IB",,33.955478,-83.385745,,,0,,0
+10374,10374,"W Broad St at St Marys IB",,33.950064,-83.408291,,,0,,0
+10375,10375,"1925 W Broad Street",,33.951576,-83.401661,,,0,,0
+10377,10377,"1998 W Broad Street",,33.951401,-83.403533,,,0,,0
+10378,10378,"2113 W Broad Street",,33.950753,-83.405064,,,0,,0
+10379,10379,"2226 West Broad",,33.949665,-83.410835,,,0,,0
+10381,10381,"W Broad St at Minor St IB",,33.952648,-83.397304,,,0,,0
+10382,10382,"W Broad St at N Newton St OB",,33.956469,-83.381104,,,0,,0
+10385,10385,"W Broad St at S Newton St IB",,33.956352,-83.380955,,,0,,0
+10386,10386,"W Broad St at S Chase St IB",,33.954169,-83.391099,,,0,,0
+10388,10388,"W Broad St at S Rocksprings St IB",,33.95343,-83.393941,,,0,,0
+10389,10389,"West Broad at Rocksprings OB",,33.953726,-83.393545,,,0,,0
+10391,10391,"W Hancock Ave at Glenhaven Ave OB",,33.95329,-83.397657,,,0,,0
+10392,10392,"W Hancock Ave at N Billups St OB",,33.95623,-83.392994,,,0,,0
+10393,10393,"W Hancock Ave at N Finley St OB",,33.958573,-83.383412,,,0,,0
+10394,10394,"W Hancock Ave at N Franklin St OB",,33.956906,-83.390337,,,0,,0
+10395,10395,"W Hancock Ave at N Harris St OB",,33.957431,-83.388026,,,0,,0
+10396,10396,"W Hancock Ave at N Newton St OB",,33.958843,-83.382244,,,0,,0
+10397,10397,"W Hancock Ave at N Pope St OB",,33.958209,-83.384825,,,0,,0
+10398,10398,"W Hancock Ave at N Rocksprings Rd OB",,33.955904,-83.394155,,,0,,0
+10400,10400,"Washington Dr at Luther Ln IB",,33.95742,-83.346324,,,0,,0
+10404,10404,"Westchester at Tallassee Club Villas IB",,33.963676,-83.434708,,,0,,0
+10410,10410,"410 Whit Davis Road",,33.924125,-83.31121,,,0,,0
+10411,10411,"Whit Davis Rd Across From Pettit Ln IB",,33.922044,-83.310874,,,0,,0
+10412,10412,"730 Whit Davis Road",,33.918919,-83.311587,,,0,,0
+10413,10413,"Whit Davis Rd at Carrington Dr OB",,33.916168,-83.311797,,,0,,0
+10414,10414,"Whit Davis Rd at Cedar Springs Dr IB",,33.916098,-83.312025,,,0,,0
+10415,10415,"525 Whit Davis Road",,33.924148,-83.31105,,,0,,0
+10416,10416,"Whit Davis Rd at Firewood Ct IB",,33.931134,-83.311558,,,0,,0
+10417,10417,"Whit Davis Rd at Honey Tree Dr IB",,33.912029,-83.312965,,,0,,0
+10418,10418,"Whit Davis Rd at Meadow Creek Dr IB",,33.927656,-83.311565,,,0,,0
+10419,10419,"625 Whit Davis Road",,33.922009,-83.310739,,,0,,0
+10420,10420,"1105 Whit Davis Road",,33.911674,-83.313008,,,0,,0
+10421,10421,"325 Whit Davis Road",,33.927333,-83.311332,,,0,,0
+10422,10422,"Whit Davis Rd at Whisperwood Ln OB",,33.918707,-83.311518,,,0,,0
+10428,10428,"E Broad and Willow St OB",,33.958664,-83.36777,,,0,,0
+10429,10429,"Danielsville Rd and Collins Ind OB",,33.981246,-83.362035,,,0,,0
+10430,10430,"Danielsville Rd and Highland Greens OB",,33.984448,-83.359678,,,0,,0
+10431,10431,"325 Willow Street",,33.963454,-83.371329,,,0,,0
+10432,10432,"Old Hull Rd and Oak Hill OB",,33.976808,-83.35764,,,0,,0
+10433,10433,"Old Hull Rd and Athena OB",,33.980222,-83.345845,,,0,,0
+10434,10434,"Old Hull and Recycle Center OB",,33.983436,-83.342737,,,0,,0
+10435,10435,"Athens Tech and 2nd Stop OB",,33.99152,-83.336013,,,0,,0
+10438,10438,"Carver and Zatella Ln IB",,33.958403,-83.352956,,,0,,0
+10439,10439,"Baxter St and Across From Baxter Dr OB",,33.947099,-83.399231,,,0,,0
+10441,10441,"Hawthorne and Old W Broad OB",,33.953111,-83.410177,,,0,,0
+10442,10442,"Dougherty and Jackson St Inbound",,33.961322,-83.375748,,,0,,0
+10445,10445,"Willow St and North Ave OB",,33.965179,-83.371769,,,0,,0
+10446,10446,"Willow St and Whistlebury OB",,33.963786,-83.371357,,,0,,0
+10447,10447,"Thomas and W Hancock",,33.960893,-83.373795,,,0,,0
+10449,10449,"2361 W Broad Street",,33.948489,-83.414374,,,0,,0
+10450,10450,"Baxter and Clarke Middle IB",,33.945635,-83.406301,,,0,,0
+10451,10451,"Baxter and Baxter Dr IB",,33.946968,-83.399212,,,0,,0
+10452,10452,"Baxter and Bloomfield IB",,33.949433,-83.386356,,,0,,0
+10454,10454,"Wray St and Lumpkin St",,33.955243,-83.376767,,,0,,0
+10455,10455,"2090 Prince Ave",,33.969672,-83.409239,,,0,,0
+10459,10459,"Health Center OB 8",,33.963268,-83.377538,,,0,,0
+10460,10460,"Jefferson River Rd at No Name Rd",,33.994901,-83.426459,,,0,,0
+10461,10461,"Old Jefferson Rd at Jefferson River Rd",,33.989207,-83.425819,,,0,,0
+10462,10462,"Vincent Dr at Linnea Way",,33.998982,-83.414973,,,0,,0
+10464,10464,"521 North Hull Street",,33.960674,-83.379437,,,0,,0
+10465,10465,"Milledge at Southview",,33.93484,-83.383182,,,0,,0
+10466,10466,"1171 Mitchell Bridge Rd",,33.941583,-83.452409,,,0,,0
+10468,10468,"The Redland 2nd Stop IB",,33.919472,-83.367635,,,0,,0
+10469,10469,"Riverbend Pkwy at The Club Apts IB",,33.921775,-83.367972,,,0,,0
+10471,10471,"College Station at UGA Visitors Center",,33.935036,-83.371002,,,0,,0
+10472,10472,"E Campus Rd at Studio 51",,33.931163,-83.378686,,,0,,0
+10474,10474,"S Milledge at Summit Chase",,33.92913,-83.38021,,,0,,0
+10475,10475,"Oconee St at Park And Ride OB",,33.947315,-83.357535,,,0,,0
+10476,10476,"Barnett Shoals at Ikon Apts OB",,33.942516,-83.352965,,,0,,0
+10477,10477,"Barnett Shoals at The Woodlands Apt OB",,33.940411,-83.351638,,,0,,0
+10478,10478,"Barnett Shoals at Brookewood Mill OB",,33.936961,-83.350951,,,0,,0
+10479,10479,"Barnett Shoals at Dennis Dr OB",,33.927273,-83.341326,,,0,,0
+10480,10480,"Gaines School at Presbyterian Church OB",,33.926141,-83.338708,,,0,,0
+10481,10481,"E Broad at The Foundation Apt OB",,33.952778,-83.356468,,,0,,0
+10483,10483,"2950 Atlanta Highway",,33.944369,-83.439056,,,0,,0
+10484,10484,"W Broad St at Broadacres OB",,33.953142,-83.395957,,,0,,0
+10485,10485,"Atlanta Hwy at Budget Motel IB",,33.939421,-83.453015,,,0,,0
+10486,10486,"Atlanta Hwy at Bernstein Funeral IB",,33.94012,-83.450383,,,0,,0
+10487,10487,"Atlanta Hwy at Rivers Edge IB",,33.946816,-83.421823,,,0,,0
+10488,10488,"Mitchell Brdg at The Preserve Dr",,33.944343,-83.449806,,,0,,0
+10490,10490,"Hwy 29 at Athens Tech Bldg P",,33.98989,-83.341411,,,0,,0
+10493,10493,"Gaines School Rd Across Ponderosa Dr IB",,33.934328,-83.328388,,,0,,0
+10494,10494,"Gaines School Rd at Legacy Apts IB",,33.932937,-83.331313,,,0,,0
+10495,10495,"Gaines School Rd at The Pointe Apts IB",,33.931982,-83.332986,,,0,,0
+10497,10497,"178 Highland Park Drive",,33.914845,-83.321991,,,0,,0
+10498,10498,"160 Highland Park Drive",,33.915404,-83.322814,,,0,,0
+10499,10499,"1245 Cedar Shoals Drive",,33.924812,-83.332558,,,0,,0
+10502,10502,"1025 Barnett Shoals at Lakewood Hills",,33.934689,-83.350234,,,0,,0
+10503,10503,"Barnett Shoals across Carriage Ln IB",,33.936252,-83.350674,,,0,,0
+10504,10504,"1321 Oconee Street",,33.948082,-83.358253,,,0,,0
+10505,10505,"Cedar Shoals at College Glen",,33.926018,-83.334793,,,0,,0
+10508,10508,"Gaines School at Maison Dr OB",,33.936274,-83.325492,,,0,,0
+10509,10509,"Macon Hwy at Martha Dr IB",,33.912414,-83.399724,,,0,,0
+10510,10510,"River Club",,33.91389,-83.3983,,,0,,0
+10511,10511,"Milledge Ave at Milledge Ave Ext IB",,33.931731,-83.38198,,,0,,0
+10512,10512,"Milledge Ave at University Dr IB",,33.937221,-83.38439,,,0,,0
+10513,10513,"S Lumpkin at Westview Dr OB",,33.935065,-83.389491,,,0,,0
+10514,10514,"S Lumpkin at Woodrow OB",,33.941585,-83.385579,,,0,,0
+10515,10515,"Whit Davis Across From Firewood Ct OB",,33.930819,-83.311559,,,0,,0
+10516,10516,"1195 Cedar Shoals Drive",,33.92615,-83.334632,,,0,,0
+10519,10519,"Baxter St at Rocksprings St OB",,33.948284,-83.392084,,,0,,0
+10520,10520,"240 Mitchell Bridge Road",,33.961669,-83.432823,,,0,,0
+10522,10522,"Hawthorne Medical Center IB",,33.969517,-83.413902,,,0,,0
+10523,10523,"Prince Ave at Kenny Dr IB",,33.966797,-83.40613,,,0,,0
+10524,10524,"Prince Ave at UGA Health Sciences IB",,33.964626,-83.402985,,,0,,0
+10525,10525,"595 Prince Avenue",,33.960995,-83.387618,,,0,,0
+10526,10526,"892 Prince Ave",,33.961944,-83.392235,,,0,,0
+10529,10529,"Health Center IB 8",,33.96318,-83.377539,,,0,,0
+10530,10530,"Newton Bridge at Kathwood Dr IB",,33.988892,-83.397958,,,0,,0
+10531,10531,"Ruth St at Magnolia Bluff Dr OB",,33.972324,-83.374793,,,0,,0
+10532,10532,"Lake St at Northside Dr OB",,33.977142,-83.370804,,,0,,0
+10539,10539,"UGA Human Resources",,33.956538,-83.373588,,,0,,0
+10540,10540,"Gilbert Hall IB",,33.954466,-83.376423,,,0,,0
+10542,10542,"Milledge Ave at Milledge Place IB",,33.917297,-83.377737,,,0,,0
+10545,10545,"Tallasee at Westchester",,33.966453,-83.433369,,,0,,0
+10546,10546,"W Broad St at Billups St OB",,33.954083,-83.392082,,,0,,0
+10548,10548,"Trail Creek Village",,33.995506,-83.335104,,,0,,0
+10549,10549,"Hwy 29 at Regional First Care",,33.993955,-83.338441,,,0,,0
+10554,10554,"Freeman Dr at Stop and Shop",,33.980783,-83.362951,,,0,,0
+10555,10555,"Hallmark Mobile Home Park",,33.961303,-83.331016,,,0,,0
+10556,10556,"Athena Drive and Olympic Drive",,33.975333,-83.329349,,,0,,0
+10557,10557,"North Ave and Hull Road",,33.988126,-83.356767,,,0,,0
+10558,10558,"JJ Harris Elementary School",,34.010443,-83.346326,,,0,,0
+10560,10560,"Voyles Road and Spring Valley Road",,33.98771,-83.302761,,,0,,0
+10561,10561,"Trail Creek - (Rt. 30 - Northside)",,33.995568,-83.335295,,,0,,0
+10562,10562,"Pinewoods",,34.01048,-83.327865,,,0,,0
+10575,10575,"116 Whitehead Road",,33.98817,-83.431572,,,0,,0
+10576,10576,"342 Whitehead Road",,33.984363,-83.43315,,,0,,0
+10577,10577,"Whitehead Road at Quailwood Drive",,33.979755,-83.433837,,,0,,0
+10578,10578,"Whitehead Road at Edgewood Drive",,33.977195,-83.43465,,,0,,0
+10579,10579,"Whitehead Road at Hunt Road",,33.973663,-83.43652,,,0,,0
+10580,10580,"Whitehead at Tallassee",,33.96914,-83.43791,,,0,,0
+10594,10594,"1250 South Lumpkin Outbbound",,33.944196,-83.380857,,,0,,0
+10596,10596,"Lexington Gaines Time Point only",,33.938996,-83.322788,,,0,,0
+10603,10603,"Kroger at College Station Inbound",,33.920451,-83.344023,,,0,,0
+10604,10604,"Barnett Shoals at Forest Road Inbound",,33.920989,-83.341715,,,0,,0
+10605,10605,"140 Barber Street",,33.961419,-83.384169,,,0,,0
+10606,10606,"Barber at Prince Avenue Inbound",,33.961603,-83.384347,,,0,,0
+10619,10619,"Oglethorpe Avenue at Sunset Drive",,33.9624,-83.41063,,,0,,0
+10628,10628,"3130 Atlanta Highway",,33.942302,-83.444022,,,0,,0
+10637,10637,"275 Collins Industrial",,33.985774,-83.34552,,,0,,0
+10638,10638,"231 Collins Industrial",,33.983202,-83.348004,,,0,,0
+10639,10639,"205 Collins Industrial",,33.981282,-83.34985,,,0,,0
+10640,10640,"195 Collins Industrial",,33.980266,-83.355146,,,0,,0
+10641,10641,"111 Collins Industrial",,33.980428,-83.361596,,,0,,0
+10642,10642,"247 Pulaski Street",,33.958288,-83.380458,,,0,,0
+10644,10644,"Lumpkin Street at Riverview OB",,33.930889,-83.392928,,,0,,0
+10646,10646,"Lexington at Springtree",,33.941505,-83.327941,,,0,,0
+10678,10678,"Georgia Square Mall",,33.945215,-83.471248,,,0,,0
+10679,10679,"ACCGov Fire Station #2 / Cooperative Ext",,33.945329,-83.473231,,,0,,0
+10680,10680,"Cleveland Road at Atlanta Highway",,33.940669,-83.47546,,,0,,0
+10681,10681,"Oak at Poplar St OB (Temporary)",,33.952887,-83.364913,,,0,,0
+10682,10682,"539 North Hull Street",,33.961009,-83.379661,,,0,,0
+10683,10683,"East Broad at Poplar IB (Temporary)",,33.95728,-83.362456,,,0,,0
+10684,10684,"Bus Shelter on North Ave",,33.9724,-83.366172,,,0,,0
+10685,10685,"Bus Shelter Tallassee Rd",,33.966376,-83.432499,,,0,,0
+10686,10686,"Chicopee IB (Temporary)",,33.95807,-83.364274,,,0,,0
+10687,10687,"HWY 78 Bus Shelter",,33.945591,-83.433837,,,0,,0
+10688,10688,"Lex Rd Bus Shelter",,33.9445,-83.337022,,,0,,0
+10691,10691,"3320 Old Jefferson Rd",,33.984122,-83.417575,,,0,,0
+10692,10692,"940 E Broad St",,33.958775,-83.367937,,,0,,0
+10693,10693,"Georgia Square Mall",,33.94318,-83.469619,,,0,,0
+10694,10694,"Lexington Road @ Atlas Way IB",,33.94506,-83.3381,,,0,,0
+10695,10695,"Lex @ Tuckston UMC",,33.93704,-83.319069,,,0,,0
+10697,10697,"Meyers Quad",,33.946252,-83.376395,,,0,,0
+10698,10698,"College Station Road Park & Ride",,33.936215,-83.362237,,,0,,0
+10699,10699,"Lumpkin at Wray",,33.955494,-83.376551,,,0,,0
+10700,10700,"Broad at Thomas St OB",,33.958429,-83.372484,,,0,,0
+10704,10704,"College Station Rd at Barnett Shoals Rd",,33.92063,-83.345769,,,0,,0
+10705,10705,"Barber St @ Paradise Blvd NB",,33.9797,-83.39526,,,0,,0
+110,110,"Hull and Hoyt OB",,33.963958,-83.379471,,,0,,0
+111,111,"Barber and Boulevard OB",,33.964997,-83.385248,,,0,,0
+114,114,"Old Jefferson Road",,33.983133,-83.416453,,,0,,0
+117,117,"Vincent and Newton Bridge Hopehaven",,33.997234,-83.40179,,,0,,0
+118,118,"Chase and Rowe",,33.972447,-83.392607,,,0,,0
+129,129,"Five Points OB",,33.937655,-83.387455,,,0,,0
+130,130,"River Club Town Homes",,33.919566,-83.405185,,,0,,0
+156,156,"Psychology and Journalism",,33.951972,-83.373177,,,0,,0
+158,158,"Physics OB",,33.947926,-83.376853,,,0,,0
+161,161,"Coliseum OB",,33.942679,-83.377133,,,0,,0
+162,162,"Aderhold OB",,33.941299,-83.373306,,,0,,0
+163,163,"Milledge and E Campus OB",,33.928154,-83.379672,,,0,,0
+172,172,"Broad and Lumpkin OB",,33.957617,-83.376207,,,0,,0
+177,177,"UGA Arch (Downtown Athens)",,33.957375,-83.376217,,,0,,0
+184,184,"4th and Strickland IB",,33.968982,-83.365156,,,0,,0
+190,190,"Walmart",,33.934158,-83.30989,,,0,,0
+192,192,"Gaines School and Cedar Shoal South",,33.928177,-83.336991,,,0,,0
+194,194,"International Drive",,33.921496,-83.347661,,,0,,0
+196,196,"DW Brooks Dr IB",,33.94192,-83.375075,,,0,,0
+197,197,"Gaines School and Cedar Shoals",,33.927297,-83.336631,,,0,,0
+2,2,"MLK and 3rd OB",,33.963076,-83.368526,,,0,,0
+200,200,"Physics IB",,33.948379,-83.376877,,,0,,0
+201,201,"Memorial Hall IB",,33.95092,-83.37414,,,0,,0
+214,214,"Gaines School and Lexington OB",,33.937777,-83.323567,,,0,,0
+216,216,"ACC Police Department IB",,33.941519,-83.327369,,,0,,0
+238,238,"Busbee Hall",,33.937987,-83.368411,,,0,,0
+239,239,"East Campus Village",,33.942328,-83.370773,,,0,,0
+241,241,"Correll Hall",,33.952411,-83.376762,,,0,,0
+243,243,"East Campus at Cedar Inbound",,33.945346,-83.371062,,,0,,0
+261,261,"Dogwood Apartments OB",,33.977397,-83.361535,,,0,,0
+262,262,"Athens Tech OB",,33.989185,-83.338637,,,0,,0
+268,268,"Athens Area Emergency Food Bank",,33.968811,-83.386667,,,0,,0
+269,269,"Barber and Newton Brg OB",,33.977782,-83.393178,,,0,,0
+30,30,"E Broad and Dublin St OB",,33.951078,-83.354273,,,0,,0
+31,31,"Vine and Gressom OB",,33.955808,-83.354472,,,0,,0
+32,32,"Nellie B and Cone Dr OB",,33.955967,-83.352888,,,0,,0
+327,327,"Abbey West Apartments",,33.940221,-83.433312,,,0,,0
+33,33,"Martin Cir and Cook Dr OB",,33.959064,-83.349527,,,0,,0
+34,34,"Cook and Washington OB",,33.95887,-83.345683,,,0,,0
+343,343,"110 Redstone Drive",,33.911124,-83.317352,,,0,,0
+35,35,"Nellie B and Cone Drive IB",,33.956032,-83.352653,,,0,,0
+353,353,"Rolling Ridge Apartments",,33.988836,-83.401669,,,0,,0
+354,354,"The Redland Apartments",,33.918829,-83.368322,,,0,,0
+355,355,"Aderhold IB",,33.941359,-83.372771,,,0,,0
+356,356,"Riverbend at Lakeside Dr",,33.916595,-83.374999,,,0,,0
+358,358,"Fire Station 5 - 1090 Whit Davis Road",,33.911022,-83.314273,,,0,,0
+36,36,"Cone Dr and Zebulon IB",,33.956682,-83.352649,,,0,,0
+360,360,"DFCS OB",,33.972271,-83.365997,,,0,,0
+37,37,"E Carver and Macedonia IB",,33.959922,-83.353786,,,0,,0
+38,38,"E Carver and Peter St IB",,33.962545,-83.356474,,,0,,0
+380,380,"Broad at 2170 West Broad",,33.950381,-83.407851,,,0,,0
+39,39,"Peter and Vine St IB",,33.95939,-83.359316,,,0,,0
+40,40,"Vine St and 1st St IB",,33.961992,-83.364908,,,0,,0
+400,400,"North Ave and Ruth St IB",,33.973399,-83.365411,,,0,,0
+401,401,"North Ave and Strickland IB",,33.969994,-83.368303,,,0,,0
+402,402,"1st and MLK-Chicopee IB",,33.959405,-83.366494,,,0,,0
+406,406,"Old Epps Bridge Rd",,33.939815,-83.431333,,,0,,0
+408,408,"2241 W Broad Street",,33.949195,-83.411455,,,0,,0
+411,411,"North Ave and MLK IB",,33.966915,-83.3712,,,0,,0
+412,412,"810  Hawthorne Avenue",,33.962879,-83.413863,,,0,,0
+413,413,"Baxter and Alps OB",,33.946595,-83.409046,,,0,,0
+414,414,"771 Prince Avenue",,33.961394,-83.390047,,,0,,0
+415,415,"Prince at Barber",,33.96041,-83.383927,,,0,,0
+421,421,"Broad and Holman OB 2",,33.952196,-83.400322,,,0,,0
+422,422,"Denny Tower",,33.960396,-83.3797,,,0,,0
+423,423,"Oglethorpe Elem Sch OB 2",,33.962493,-83.421954,,,0,,0
+426,426,"Prince and Barber OB",,33.960514,-83.383597,,,0,,0
+431,431,"Boulevard and Chase IB",,33.965874,-83.39269,,,0,,0
+436,436,"Broad and Milledge IB",,33.954632,-83.389178,,,0,,0
+437,437,"Broad and Milledge OB",,33.954909,-83.388778,,,0,,0
+438,438,"Atlanta Hwy at 2636 Atlanta Highway",,33.946639,-83.426834,,,0,,0
+439,439,"Atlanta Hwy at Athens W OB",,33.940623,-83.449836,,,0,,0
+448,448,"1300 Cedar Shoals Drive",,33.923443,-83.330443,,,0,,0
+451,451,"Newton Bridge and Kathwood OB",,33.989444,-83.398665,,,0,,0
+456,456,"Chicopee OB",,33.958107,-83.365181,,,0,,0
+464,464,"Snelling Dining Hall IB",,33.945423,-83.37637,,,0,,0
+465,465,"University Village Building K",,33.936306,-83.373535,,,0,,0
+467,467,"Milledge Place Apts Outbound",,33.917322,-83.377897,,,0,,0
+468,468,"E Campus and College IB",,33.936305,-83.373343,,,0,,0
+471,471,"Health Center IB",,33.958599,-83.35551,,,0,,0
+472,472,"Hancock and College OB",,33.96024,-83.376379,,,0,,0
+473,473,"Hancock and Milledge OB",,33.957287,-83.388877,,,0,,0
+477,477,"Gardenia Drive OB",,33.951094,-83.413082,,,0,,0
+5,5,"Dept Of Labor OB",,33.971184,-83.366946,,,0,,0
+545,545,"Clark Crossing Plaza IB",,33.938919,-83.456379,,,0,,0
+57,57,"UGA Main Library",,33.954977,-83.373237,,,0,,0
+59,59,"Tate Center",,33.95089,-83.374283,,,0,,0
+6,6,"Athens Plaza OB",,33.975226,-83.364693,,,0,,0
+606,606,"Mission Sqaure",,33.940783,-83.466857,,,0,,0
+607,607,"Atlanta Hwy at Ultimate Dr",,33.94363,-83.440223,,,0,,0
+609,609,"Linda Ave @ Linda Ave @ Clarke Cty",,34.002681,-83.350868,,,0,,0
+610,610,"Magnolia Manor",,34.015429,-83.34428,,,0,,0
+611,611,"Chevron @ Hwy 29",,34.028441,-83.318359,,,0,,0
+612,612,"Ingles (Hwy 29 bw gas station ATM",,34.029076,-83.31687,,,0,,0
+613,613,"Country Corner MHP",,34.015649,-83.32452,,,0,,0
+614,614,"Manor Lake @ Hwy 29",,34.000789,-83.334052,,,0,,0
+615,615,"Volyes Rd @ Olympic Dr",,33.996497,-83.321808,,,0,,0
+616,616,"Ranick Rd @ Winterville Rd",,33.963501,-83.315666,,,0,,0
+617,617,"Winterville Rd @ Skelton Rd",,33.956066,-83.32565,,,0,,0
+620,620,"FS 9 1650 Danielsville Rd",,33.99778,-83.353819,,,0,,0
+621,621,"295 W Washington St",,33.958249,-83.380259,,,0,,0
+622,622,"Bus Shelter Newton Rd",,33.978808,-83.394936,,,0,,0
+623,623,"Coliseum IB",,33.943134,-83.377418,,,0,,0
+624,624,"NellieB and Athens Perimeter",,33.955933,-83.350654,,,0,,0
+625,625,"Milledge Ave @ Weymand Cir SB",,33.918892,-83.378082,,,0,,0
+63,63,"Baxter and Milledge OB",,33.94945,-83.386681,,,0,,0
+64,64,"St Marys Hospital OB",,33.945822,-83.406373,,,0,,0
+65,65,"Alps Rd and Broad OB",,33.949007,-83.409396,,,0,,0
+66,66,"Hawthorne at Salvation Army OB",,33.958299,-83.412662,,,0,,0
+68,68,"Westchester Dr - Apts Rt 5",,33.961971,-83.434535,,,0,,0
+7,7,"Danielsville and Fowler",,33.988467,-83.357791,,,0,,0
+70,70,"Westchester and Tallassee IB",,33.966433,-83.433379,,,0,,0
+72,72,"Prince Ave and Sunset Dr IB",,33.968948,-83.408813,,,0,,0
+73,73,"Piedmont Regional Medical Center IB",,33.962496,-83.398797,,,0,,0
+74,74,"227 West Dougherty Street",,33.96019,-83.379621,,,0,,0
+8,8,"Fowler Drive School",,33.988927,-83.362414,,,0,,0
+81,81,"Epps Bridge at Club Drive",,33.942661,-83.429212,,,0,,0
+82,82,"Baxter and Alps IB",,33.946561,-83.409267,,,0,,0
+83,83,"Baxter and Milledge IB",,33.949095,-83.387851,,,0,,0
+84,84,"Hull St and Baxter St IB",,33.953239,-83.378339,,,0,,0
+9,9,"Fowler and Freeman",,33.989127,-83.364018,,,0,,0
+93,93,"Piedmont Regional Medical Center OB",,33.962489,-83.39785,,,0,,0
+95,95,"YMCA OB",,33.963878,-83.414421,,,0,,0
+96,96,"Homewood Hills",,33.973879,-83.414559,,,0,,0
+98,98,"Forest Heights",,33.955715,-83.429712,,,0,,0
