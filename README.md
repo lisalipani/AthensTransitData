@@ -14,8 +14,8 @@ Does Athens Transit provide access to public transportation across all residenti
 5. Exported SQL results to R for plotting and additional geospatial analysis (AthTransit.Rmd)
 
 ## Skills
-Python: numpy, pandas, geospatial analysis
-SQL: filtering, sorting, aggregation, window functions, CTEs, case statements
+Python: numpy, pandas, geospatial analysis\
+SQL: filtering, sorting, aggregation, window functions, CTEs, case statements\
 R: tidyverse, ggplot2, kmeans clustering, geospatial analysis, joins
 
 ## Results and Business Recommendation
